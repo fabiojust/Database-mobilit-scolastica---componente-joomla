@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="4.0" method="upgrade">
+	<name>COM_MOBILITASCOLASTICA</name>
+	<author>Fabio Just</author>
+	<creationDate>2026-04-04</creationDate>
+	<copyright>2026</copyright>
+	<license>GNU General Public License v2.0+</license>
+	<version>1.0.0</version>
+	<description>COM_MOBILITASCOLASTICA_DESC</description>
+	
+	<namespace path="src">Joomla\Component\Mobilitascolastica</namespace>
+	
+	<administration>
+		<menu img="components/com_mobilitascolastica/media/images/icon.png">COM_MOBILITASCOLASTICA</menu>
+		<submenu>
+			<menu controller="studenti">COM_MOBILITASCOLASTICA_STUDENTI</menu>
+			<menu controller="configurazione">COM_MOBILITASCOLASTICA_CONFIGURAZIONE</menu>
+		</submenu>
+		<files folder="admin">
+			<folder>controllers</folder>
+			<folder>models</folder>
+			<folder>views</folder>
+			<folder>sql</folder>
+			<filename>index.html</filename>
+		</files>
+	</administration>
+	
+	<site>
+		<files folder="site">
+			<folder>controllers</folder>
+			<folder>models</folder>
+			<folder>views</folder>
+			<filename>index.html</filename>
+		</files>
+	</site>
+	
+	<media destination="com_mobilitascolastica" folder="media">
+		<filename>index.html</filename>
+		<folder>css</folder>
+		<folder>js</folder>
+	</media>
+	
+	<install>
+		<sql>
+			<file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file>
+		</sql>
+	</install>
+	
+	<language tag="it-IT" folder="language/it-IT">
+		<filename>com_mobilitascolastica.ini</filename>
+		<filename>com_mobilitascolastica.sys.ini</filename>
+	</language>
+</extension>
